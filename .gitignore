@@ -1,0 +1,20 @@
+# Segredos e configuração local
+.env*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Editor e sistema operacional
+.vscode/
+Thumbs.db
