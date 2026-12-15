@@ -1,0 +1,26 @@
+# Segredos e configuração local
+.env*
+*.pem
+*.key
+
+# Python
+*.pyc
+__pycache__/
+.venv/
+.mypy_cache/
+.pytest_cache/
+tests/
+
+# Banco de dados local
+*.sqlite3
+*.db
+
+# Git
+
+.git/
+.gitignore
+.github/
+
+# Documentos
+requirements-dev.txt
+README.md
